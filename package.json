@@ -28,7 +28,7 @@
     "extract-zip": "^2.0.1",
     "follow-redirects": "^1.15.2",
     "nodejs-file-downloader": "^4.10.3",
-    "rimraf": "^3.0.2",
+    "rimraf": "^6.1.3",
     "yargs": "^17.6.2"
   }
 }
